@@ -1,3 +1,5 @@
+#This project was built by Sudip Shrestha and Riwaj Pudasaini
+
 # 🚗 Used Car Price Prediction
 
 A Machine Learning project that predicts the selling price of used cars based on their specifications and characteristics. Built using Python, Pandas, NumPy, and Scikit-learn.
