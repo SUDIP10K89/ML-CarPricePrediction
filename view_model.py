@@ -4,4 +4,4 @@ import joblib
 model = joblib.load("models/car_price_model.pkl")
 
 # Display model
-print(model)
+print(model) 
